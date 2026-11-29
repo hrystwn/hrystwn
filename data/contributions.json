@@ -1,50 +1,15 @@
 {
   "username": "hrystwn",
-  "total": 92,
+  "total": 93,
   "stats": {
-    "currentStreak": 22,
-    "longestStreak": 22,
+    "currentStreak": 23,
+    "longestStreak": 23,
     "bestDay": {
       "date": "2026-11-12",
       "count": 28
     }
   },
   "days": [
-    {
-      "date": "2025-11-23",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-24",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-25",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-26",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-27",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-28",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-29",
-      "level": 0,
-      "count": 0
-    },
     {
       "date": "2025-11-30",
       "level": 0,
@@ -1862,6 +1827,11 @@
     },
     {
       "date": "2026-11-28",
+      "level": 2,
+      "count": 1
+    },
+    {
+      "date": "2026-11-29",
       "level": 0,
       "count": 0
     }
