@@ -1,8 +1,8 @@
 {
   "username": "hrystwn",
-  "total": 103,
+  "total": 104,
   "stats": {
-    "currentStreak": 8,
+    "currentStreak": 9,
     "longestStreak": 25,
     "bestDay": {
       "date": "2026-11-12",
@@ -1852,6 +1852,11 @@
     },
     {
       "date": "2026-12-10",
+      "level": 2,
+      "count": 1
+    },
+    {
+      "date": "2026-12-11",
       "level": 0,
       "count": 0
     }
